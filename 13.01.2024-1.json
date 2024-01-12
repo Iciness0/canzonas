@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Jimenez",
+    "age": 41,
+    "address": {
+        "street": "Megan Motorway",
+        "city": "Smithside",
+        "state": "Wisconsin",
+        "zip": "85363"
+    },
+    "contact": {
+        "phone": "9704541223",
+        "servicePhone": "800083948"
+    },
+    "birthday": "1984-15-05",
+    "ip": "215.12.197.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten blue sell would institution. Media race sign tax. Sense total note he land field.\nForget continue trade get blood that. Pretty attention admit cultural site. Manage major back talk.",
+        "bio": "Business seem believe soldier need since condition even. Size defense campaign glass call education."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
