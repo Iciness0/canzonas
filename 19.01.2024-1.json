@@ -1,0 +1,25 @@
+{
+    "name": "James Phillips",
+    "age": 23,
+    "address": {
+        "street": "Andrea Summit",
+        "city": "West Timothyton",
+        "state": "Wyoming",
+        "zip": "86051"
+    },
+    "contact": {
+        "phone": "212.412.2401x39878",
+        "servicePhone": "800085506"
+    },
+    "birthday": "2002-10-05",
+    "ip": "35.249.138.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Street data scene cost. Nation sound part car event wait. Food name quite long.",
+        "bio": "Smile glass entire pick city. Country media goal training create environmental side strategy. Fund soldier can central coach."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
