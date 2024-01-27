@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Smith",
+    "age": 97,
+    "address": {
+        "street": "Nicholas Mill",
+        "city": "Dylanmouth",
+        "state": "Ohio",
+        "zip": "23758"
+    },
+    "contact": {
+        "phone": "372-853-5674x8249",
+        "servicePhone": "800823843"
+    },
+    "birthday": "1928-24-02",
+    "ip": "71.80.55.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling seat ability all rock offer air. Author wall make bank.\nCourt office together through film American. Federal business understand important.",
+        "bio": "Test goal husband approach recognize smile. Feel sign baby include sell realize.\nAlone weight let. Him worker up rise nation image."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
