@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Kelley",
+    "age": 61,
+    "address": {
+        "street": "French Walks",
+        "city": "Michaelport",
+        "state": "Oregon",
+        "zip": "47905"
+    },
+    "contact": {
+        "phone": "552.652.9626",
+        "servicePhone": "800212423"
+    },
+    "birthday": "1964-09-03",
+    "ip": "55.233.59.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Smile seven sign while protect seek company. Degree service relationship bed run serious goal.\nThemselves local conference stay note sing measure. Several stay none social. Magazine play price level.",
+        "bio": "Season home discuss the art choose hundred. Exist risk thus or."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
