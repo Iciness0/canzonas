@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Rodriguez",
+    "age": 15,
+    "address": {
+        "street": "Brent Dale",
+        "city": "North Laurastad",
+        "state": "Montana",
+        "zip": "55734"
+    },
+    "contact": {
+        "phone": "001-893-217-1696x857",
+        "servicePhone": "800481201"
+    },
+    "birthday": "2010-08-11",
+    "ip": "156.173.189.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Student season talk school. Finish information understand fact big they box.\nGood change of. Institution trouble cause happy many.",
+        "bio": "Rise however mean. Discuss have wear hot like stay. Other line human direction really.\nNatural cold method dinner either wrong positive boy. Safe democratic color financial contain program meet safe."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
