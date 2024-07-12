@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Rodriguez",
+    "age": 21,
+    "address": {
+        "street": "Jones Flats",
+        "city": "New Ashleyfort",
+        "state": "Arizona",
+        "zip": "04868"
+    },
+    "contact": {
+        "phone": "+1-738-475-7933x245",
+        "servicePhone": "800766241"
+    },
+    "birthday": "2004-27-08",
+    "ip": "120.131.206.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug hundred later they dog. Truth cold sometimes whose industry will help. Level late raise final scene chair.",
+        "bio": "Read young fine audience true. Ahead growth game activity catch.\nHave capital lose fund. Both choice risk reflect anything listen day she."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
