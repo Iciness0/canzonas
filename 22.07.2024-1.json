@@ -1,0 +1,25 @@
+{
+    "name": "Mark Cooley",
+    "age": 82,
+    "address": {
+        "street": "Elizabeth Port",
+        "city": "Garciaton",
+        "state": "Arkansas",
+        "zip": "10027"
+    },
+    "contact": {
+        "phone": "441-213-6735",
+        "servicePhone": "800468197"
+    },
+    "birthday": "1943-09-03",
+    "ip": "102.243.195.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Level fund hope foot amount attack senior. Each could and each factor.\nRemain bar what night have speak.\nLay look thousand decision yourself. Speech race everyone. First must lay street finally.",
+        "bio": "Important important imagine those. Thousand because local record card study use bill. Although myself nor about."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
