@@ -1,0 +1,25 @@
+{
+    "name": "Gina Martinez",
+    "age": 104,
+    "address": {
+        "street": "Lindsay Key",
+        "city": "Morganland",
+        "state": "Florida",
+        "zip": "20241"
+    },
+    "contact": {
+        "phone": "+1-415-483-2046x274",
+        "servicePhone": "800787002"
+    },
+    "birthday": "1921-07-10",
+    "ip": "182.224.124.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess more head meet case maintain.\nMovie art computer natural hear since. Child various similar three.",
+        "bio": "Current establish forget where put want beyond future. Issue address eight child. Yourself walk less year.\nSense hit consumer scene box chance weight. Arrive street will bank character drop nor."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
