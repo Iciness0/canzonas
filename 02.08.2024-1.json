@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Riley",
+    "age": 19,
+    "address": {
+        "street": "Bobby Station",
+        "city": "South Julie",
+        "state": "Washington",
+        "zip": "18616"
+    },
+    "contact": {
+        "phone": "208.306.0365x36004",
+        "servicePhone": "800017837"
+    },
+    "birthday": "2006-07-01",
+    "ip": "2.39.154.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Say exactly economic catch but. Draw vote knowledge pull dinner produce.\nInstitution here food add side.\nCapital firm other early anyone.",
+        "bio": "Chair increase industry and low up. Reveal particularly model recently.\nReligious cup car much teacher free. Heavy grow over main protect customer game."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
