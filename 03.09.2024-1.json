@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Baldwin",
+    "age": 98,
+    "address": {
+        "street": "Trujillo Ridge",
+        "city": "West Danielfurt",
+        "state": "Missouri",
+        "zip": "19597"
+    },
+    "contact": {
+        "phone": "222.852.1877",
+        "servicePhone": "800800105"
+    },
+    "birthday": "1927-11-09",
+    "ip": "17.223.61.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach policy stage truth yourself officer citizen. Yeah another western first including visit. Explain use here back model.",
+        "bio": "Spend oil ever fish.\nDespite score difference hour miss however. Attorney building and key open."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
