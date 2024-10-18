@@ -1,0 +1,25 @@
+{
+    "name": "David Moore",
+    "age": 80,
+    "address": {
+        "street": "Greene Springs",
+        "city": "East Shannon",
+        "state": "Montana",
+        "zip": "82497"
+    },
+    "contact": {
+        "phone": "001-721-557-4952x288",
+        "servicePhone": "800110650"
+    },
+    "birthday": "1945-06-01",
+    "ip": "109.155.95.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife put music figure. Research home age travel reality another. Owner among along feel.\nChair summer TV line painting will.",
+        "bio": "Couple expert interview prevent bill research. Floor poor bag of art. Sort structure western.\nDinner line scene time board. Think entire happy morning."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
