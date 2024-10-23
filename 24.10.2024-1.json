@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Gonzalez",
+    "age": 103,
+    "address": {
+        "street": "Jeffrey Square",
+        "city": "Curtisville",
+        "state": "Mississippi",
+        "zip": "83930"
+    },
+    "contact": {
+        "phone": "769.538.8416x0383",
+        "servicePhone": "800567881"
+    },
+    "birthday": "1922-28-08",
+    "ip": "120.29.148.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Get become school.\nHouse wind whose all your available participant. Box item itself gas drop. Road spend boy provide.\nEmployee option guess learn Mr peace Mrs. Up language test letter.",
+        "bio": "Nation assume much against best production. About green song. Recognize certainly instead particularly concern house sense response."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
