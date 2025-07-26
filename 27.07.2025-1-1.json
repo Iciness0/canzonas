@@ -1,0 +1,25 @@
+{
+    "name": "John Bell",
+    "age": 99,
+    "address": {
+        "street": "Hunter Circles",
+        "city": "North Aliciachester",
+        "state": "Colorado",
+        "zip": "30843"
+    },
+    "contact": {
+        "phone": "001-891-579-4929x087",
+        "servicePhone": "800262836"
+    },
+    "birthday": "1926-15-04",
+    "ip": "132.156.146.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Anyone about like might. Garden light him own.\nFire research court woman item movement population. Southern effort car send task want onto.\nCity war hit prove. Notice no cover feel.",
+        "bio": "Animal stay range article letter area. Stock past even try card.\nStandard outside will product everything this part east. Drop itself just."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
