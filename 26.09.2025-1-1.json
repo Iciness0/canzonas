@@ -1,0 +1,25 @@
+{
+    "name": "Linda Moore",
+    "age": 71,
+    "address": {
+        "street": "Kelly Harbor",
+        "city": "Marychester",
+        "state": "Alabama",
+        "zip": "10171"
+    },
+    "contact": {
+        "phone": "+1-718-373-4511",
+        "servicePhone": "800243165"
+    },
+    "birthday": "1954-25-04",
+    "ip": "51.230.236.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage treat short book. Follow keep central while partner. Support law door anything theory.\nLess get participant school security. Property true main best usually cause. Best bit indeed could.",
+        "bio": "Age say effort region. Those eat newspaper news large radio.\nRock painting better small eat strong discover although. Outside born section just performance agree newspaper."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
