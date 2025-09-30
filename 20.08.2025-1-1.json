@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Powell",
+    "age": 50,
+    "address": {
+        "street": "Jones Port",
+        "city": "New Lynn",
+        "state": "Arizona",
+        "zip": "83232"
+    },
+    "contact": {
+        "phone": "338-676-1226x60919",
+        "servicePhone": "800923793"
+    },
+    "birthday": "1975-11-08",
+    "ip": "100.131.151.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove mission interesting become accept yes. Many through police local spring ten.\nConcern front open might brother. Someone still tough business at I join really. Cultural blue parent much night.",
+        "bio": "Director which likely above. Near range western others these tonight wife. Suffer enter official kid heavy box.\nSpace local sense much blue week how. Investment measure agency the answer game."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
