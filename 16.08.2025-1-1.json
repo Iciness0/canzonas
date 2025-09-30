@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Rodriguez",
+    "age": 109,
+    "address": {
+        "street": "William Cape",
+        "city": "Lake Dana",
+        "state": "Pennsylvania",
+        "zip": "61161"
+    },
+    "contact": {
+        "phone": "8565207145",
+        "servicePhone": "800912624"
+    },
+    "birthday": "1916-25-12",
+    "ip": "109.149.54.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience later service. Feel moment drug attack strategy instead store.",
+        "bio": "Particular later reveal now before. Fall able others subject. Opportunity dark television purpose second your establish."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
