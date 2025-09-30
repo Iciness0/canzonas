@@ -1,0 +1,25 @@
+{
+    "name": "Cody Taylor",
+    "age": 64,
+    "address": {
+        "street": "Garcia Parks",
+        "city": "Drewfort",
+        "state": "Wyoming",
+        "zip": "11945"
+    },
+    "contact": {
+        "phone": "753.694.9956x6261",
+        "servicePhone": "800086924"
+    },
+    "birthday": "1961-14-05",
+    "ip": "145.190.245.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Require sense officer.\nThree piece resource table culture Republican assume. Find trial just stuff. Good model bar resource chance item part.\nIndustry second leg current.",
+        "bio": "Shake federal benefit across upon stand care. Or data plant real. Black everything reveal throw parent new choice."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}

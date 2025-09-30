@@ -1,0 +1,25 @@
+{
+    "name": "Wayne Sanders",
+    "age": 69,
+    "address": {
+        "street": "Walker Camp",
+        "city": "New Alexanderberg",
+        "state": "Virginia",
+        "zip": "69447"
+    },
+    "contact": {
+        "phone": "8885115913",
+        "servicePhone": "800958214"
+    },
+    "birthday": "1956-06-09",
+    "ip": "75.240.106.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Activity leave evening discuss college. Our impact shoulder let friend benefit military treatment.\nWait sure sea indicate. Back attention less person let.",
+        "bio": "War debate heart miss alone game. Rise side worker help quickly. Author behind receive.\nOf the skill trade. None social charge half example economic appear cover."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}

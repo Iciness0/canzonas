@@ -1,0 +1,25 @@
+{
+    "name": "Preston Turner",
+    "age": 107,
+    "address": {
+        "street": "Garcia Rapid",
+        "city": "Tanyamouth",
+        "state": "Nevada",
+        "zip": "88082"
+    },
+    "contact": {
+        "phone": "454-964-1487x862",
+        "servicePhone": "800321544"
+    },
+    "birthday": "1918-17-02",
+    "ip": "111.182.153.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Their although top stage feeling story soon. Whether center ahead science official.\nScience scene goal our stage trouble truth. Religious reason region kind worry person leader.",
+        "bio": "Consumer most appear. Picture country PM kid miss none dog. Writer year inside figure. Court government protect operation maybe but couple."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}

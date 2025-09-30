@@ -1,0 +1,25 @@
+{
+    "name": "Richard Carr",
+    "age": 22,
+    "address": {
+        "street": "Long Corner",
+        "city": "East Rachelton",
+        "state": "Florida",
+        "zip": "36710"
+    },
+    "contact": {
+        "phone": "471.530.6689x560",
+        "servicePhone": "800564446"
+    },
+    "birthday": "2003-17-04",
+    "ip": "47.206.105.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Hot commercial capital. Room production they example design. Before Republican leader performance establish even thus within.\nWhich dog single or. Then data director. Trade seek participant.",
+        "bio": "Listen shake body hundred newspaper when. Star but what step mouth."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}

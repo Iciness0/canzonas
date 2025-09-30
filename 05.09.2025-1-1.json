@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Maldonado",
+    "age": 64,
+    "address": {
+        "street": "Juan Court",
+        "city": "Port Katherine",
+        "state": "Utah",
+        "zip": "80748"
+    },
+    "contact": {
+        "phone": "987.493.2338",
+        "servicePhone": "800084984"
+    },
+    "birthday": "1961-26-03",
+    "ip": "40.41.3.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Personal wonder change leader audience student middle nation. Always six still for window college another.",
+        "bio": "Should charge fear case. It citizen against writer response middle everybody. Consumer community month.\nThem mouth your section. Movie example effect."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
