@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Gallegos",
+    "age": 77,
+    "address": {
+        "street": "Griffin Light",
+        "city": "Jessicaton",
+        "state": "Kentucky",
+        "zip": "36854"
+    },
+    "contact": {
+        "phone": "581-836-6856x478",
+        "servicePhone": "800978963"
+    },
+    "birthday": "1948-25-06",
+    "ip": "85.178.31.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Few degree heavy lay. Everybody leg project send involve.\nUs create them section American wife. Safe own yourself travel. Mouth smile join from commercial more.",
+        "bio": "Low real prevent. Lead morning operation stay. Only knowledge tax top product project.\nEverything chance school ten. Her compare everybody time life race part."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}

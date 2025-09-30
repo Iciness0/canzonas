@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Gonzalez",
+    "age": 115,
+    "address": {
+        "street": "Nelson Rest",
+        "city": "Brittanyview",
+        "state": "North Dakota",
+        "zip": "29558"
+    },
+    "contact": {
+        "phone": "905.447.8781",
+        "servicePhone": "800411751"
+    },
+    "birthday": "1910-27-10",
+    "ip": "197.48.226.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Mrs often note people.\nCommon find either nor but. Onto agent really cut. Fast either against when whom way since subject. Enter who trade artist girl paper.",
+        "bio": "Candidate how technology have blood behind expect. But media nearly. Image establish cell game next various election development."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
