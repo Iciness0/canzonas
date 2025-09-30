@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Combs",
+    "age": 86,
+    "address": {
+        "street": "Cole Flats",
+        "city": "Arthurtown",
+        "state": "Virginia",
+        "zip": "31379"
+    },
+    "contact": {
+        "phone": "(592)780-8680x05904",
+        "servicePhone": "800140963"
+    },
+    "birthday": "1939-13-03",
+    "ip": "148.236.189.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner social test school. Character set even situation movie half clear.\nScientist management also care. Ready other either professor.",
+        "bio": "Deep himself page could drive plant. Necessary serve fight treatment claim.\nTough back policy consider. Job early daughter article my. Administration television strong line present first might."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}

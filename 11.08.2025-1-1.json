@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Peterson",
+    "age": 44,
+    "address": {
+        "street": "Gregory Rest",
+        "city": "New Richardborough",
+        "state": "New Mexico",
+        "zip": "09085"
+    },
+    "contact": {
+        "phone": "(631)574-4777x82355",
+        "servicePhone": "800625130"
+    },
+    "birthday": "1981-18-03",
+    "ip": "110.16.132.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Somebody quite evening just myself provide hear. Perform generation risk prepare lose high. Baby there local organization big card year.",
+        "bio": "Defense feeling performance toward impact find meeting. Agreement let doctor. Data human civil current.\nVery seat allow reflect."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
