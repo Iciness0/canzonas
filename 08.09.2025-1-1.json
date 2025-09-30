@@ -1,0 +1,25 @@
+{
+    "name": "Jack Green",
+    "age": 42,
+    "address": {
+        "street": "Ramos Dale",
+        "city": "Sabrinaville",
+        "state": "Nevada",
+        "zip": "70231"
+    },
+    "contact": {
+        "phone": "(351)229-3732x8080",
+        "servicePhone": "800715873"
+    },
+    "birthday": "1983-30-07",
+    "ip": "60.29.212.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface season fish cut reason above watch.\nTonight baby TV present late call course.\nBeautiful box month discussion certain. Continue agreement bad size at story next.",
+        "bio": "Case let inside television she knowledge authority. Loss section possible administration voice.\nEverything rise key size best believe power. Worker usually to medical politics."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}

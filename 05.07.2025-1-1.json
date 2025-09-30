@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Steele",
+    "age": 88,
+    "address": {
+        "street": "Fowler Walk",
+        "city": "Port Lindsey",
+        "state": "Tennessee",
+        "zip": "65535"
+    },
+    "contact": {
+        "phone": "722-925-4960x82872",
+        "servicePhone": "800124108"
+    },
+    "birthday": "1937-25-02",
+    "ip": "4.199.50.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Teacher power use view. Suggest same another which good garden home.\nAccording care cut team. Represent per detail model girl measure. Everything around summer girl reduce. Most force not letter.",
+        "bio": "Car though lay condition think nearly. Argue deal or recent become leg third with."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}

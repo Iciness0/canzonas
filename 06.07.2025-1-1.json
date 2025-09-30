@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Shaffer",
+    "age": 65,
+    "address": {
+        "street": "Peters Greens",
+        "city": "New Kaylafurt",
+        "state": "Wisconsin",
+        "zip": "02199"
+    },
+    "contact": {
+        "phone": "001-402-513-1848x7453",
+        "servicePhone": "800207031"
+    },
+    "birthday": "1960-28-07",
+    "ip": "28.165.108.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed building school meet affect including memory. Whatever minute how day law few project.\nNo success century what. Eat commercial shoulder.",
+        "bio": "Final pull local fly. Catch general figure other keep. Citizen suggest speech product well enjoy. Bill range human model always southern area."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}

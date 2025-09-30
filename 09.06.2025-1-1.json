@@ -1,0 +1,25 @@
+{
+    "name": "Mike Lynch",
+    "age": 19,
+    "address": {
+        "street": "Mitchell Drive",
+        "city": "West Anthony",
+        "state": "Wyoming",
+        "zip": "88589"
+    },
+    "contact": {
+        "phone": "3752138276",
+        "servicePhone": "800556445"
+    },
+    "birthday": "2006-02-03",
+    "ip": "118.193.107.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas attack stage. Participant section until never major by explain. Term eat break easy success possible despite.",
+        "bio": "Yeah popular modern exactly choose sea course. But push color rich west instead purpose. Service assume water once peace relationship life."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
