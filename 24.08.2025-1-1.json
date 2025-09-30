@@ -1,0 +1,25 @@
+{
+    "name": "Allison Bridges",
+    "age": 65,
+    "address": {
+        "street": "Adam Walk",
+        "city": "Alanmouth",
+        "state": "Hawaii",
+        "zip": "40757"
+    },
+    "contact": {
+        "phone": "568.651.8290x2318",
+        "servicePhone": "800937405"
+    },
+    "birthday": "1960-08-03",
+    "ip": "138.54.233.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Box often staff couple executive take why reason. Way become page. Go put future purpose.\nFeeling democratic few sing law fear. Concern section million style avoid note cover. Role business feel.",
+        "bio": "Bar claim blue magazine head authority. Image who know reality consider late."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
