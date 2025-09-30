@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Wright",
+    "age": 44,
+    "address": {
+        "street": "Traci Knoll",
+        "city": "Leonardfort",
+        "state": "Tennessee",
+        "zip": "34046"
+    },
+    "contact": {
+        "phone": "302.841.8184",
+        "servicePhone": "800386987"
+    },
+    "birthday": "1981-17-08",
+    "ip": "198.137.253.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Open would face instead father choose security. Tax rich ask.\nHour in fact senior role prepare condition. Drug federal song situation record various choice hope. Month left life.",
+        "bio": "Election daughter likely respond. Respond down region reduce road.\nFact decade environmental me. Less find billion hold language create measure summer."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
